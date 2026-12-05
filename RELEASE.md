@@ -5,7 +5,7 @@ This showcase repository aggregates stable snapshots under `BSL-1.1` (free for p
 | Bundled Module | Canonical Repository | Branch | Canonical Commit SHA | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | **`torque-gateway-pro/`** & **`sqlite-wal-state/`** | `git@github.com:nasakib/loom-fabric.git` | `master` | `958535d9` | Upstream source for `loom/torque/`, `loom/gateway/`, and `loom/fabric/state_store.py` |
-| **`loom-fabric-enterprise` (Flagship Commercial Extract)** | `git@github.com:nasakib/loom-fabric-enterprise.git` | `main` | `fbb7e3c` | Standalone FastAPI gateway (`v1.1.0`), SHA-256 tamper-evident audit ledger, Luhn/secret policy engine, OpenAI + Anthropic proxy, CLI, CI, `PRICING.md`, `THREAT_MODEL.md` |
+| **`loom-fabric-enterprise` (Flagship Commercial Extract)** | `git@github.com:nasakib/loom-fabric-enterprise.git` | `main` | `b91e9ef` | Standalone downloadable app (`v1.2.0`), self-networking peer mesh + scrubbed failover, HMAC-SHA256 metering, 4-tab Network App UI, installers, SHA-256 tamper-evident audit ledger, Luhn/secret policy engine, OpenAI + Anthropic proxy, `BUSINESS_PLAN.md`, `FINANCIAL_PLAN.md`, `PRICING.md`, `THREAT_MODEL.md` |
 | **`ujit-typemetric-sdk/universal-jit/`** | `git@github.com:nasakib/universal-jit.git` | `main` | `8adb80a` | Zero-dependency C99 JIT compiler engine |
 | **`ujit-typemetric-sdk/typemetric-jit/`** | `git@github.com:nasakib/typemetric-jit.git` | `main` | `4cc719e` | Metric type-space optimization, Gonzalez bounds & harmonic LSH (`paper/` + `verification/`) |
 | **`clothos-cad-engine/`** | `git@github.com:nasakib/loom-fabric.git` | `master` | `958535d9` | Extracted from `loom/clothos/art/cad_kernel.py` |
